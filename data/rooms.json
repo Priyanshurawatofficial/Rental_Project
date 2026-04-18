@@ -1,0 +1,124 @@
+[
+  {
+    "id": "6f2b8f28-a92c-4047-9031-f9e440736a28",
+    "title": "Fully furnished room near siddhu",
+    "area": "Kehri Gaon",
+    "nearbyCollege": "Uttaranchal University",
+    "distanceKm": 2,
+    "rent": 7000,
+    "roomType": "Single",
+    "availability": "Immediate",
+    "genderPreference": "Any",
+    "amenities": [
+      "Wifi",
+      "Jacuji"
+    ],
+    "description": "Safe building and fully furnished",
+    "contactName": "Mr. Rawat",
+    "contactPhone": "+91 8077539819",
+    "createdAt": "2026-04-18T04:52:02.762Z"
+  },
+  {
+    "id": "room-1",
+    "title": "Single study room near metro",
+    "area": "Laxmi Nagar",
+    "nearbyCollege": "City College",
+    "distanceKm": 1.8,
+    "rent": 8500,
+    "roomType": "Single",
+    "availability": "Immediate",
+    "genderPreference": "Any",
+    "amenities": [
+      "WiFi",
+      "Study Table",
+      "RO Water",
+      "Laundry"
+    ],
+    "description": "Quiet lane, owner on same floor, ideal for exam preparation.",
+    "contactName": "Mr. Verma",
+    "contactPhone": "+91 90000 10001",
+    "createdAt": "2026-04-01T10:00:00.000Z"
+  },
+  {
+    "id": "room-2",
+    "title": "Shared PG with meals included",
+    "area": "Mukherjee Nagar",
+    "nearbyCollege": "Commerce University",
+    "distanceKm": 2.9,
+    "rent": 6800,
+    "roomType": "Shared",
+    "availability": "Within 7 days",
+    "genderPreference": "Girls",
+    "amenities": [
+      "Meals",
+      "WiFi",
+      "CCTV",
+      "Power Backup"
+    ],
+    "description": "Secure girls PG with daily meals and weekly cleaning.",
+    "contactName": "Mrs. Kaur",
+    "contactPhone": "+91 90000 10002",
+    "createdAt": "2026-04-02T10:00:00.000Z"
+  },
+  {
+    "id": "room-3",
+    "title": "Studio room with attached kitchen",
+    "area": "Karol Bagh",
+    "nearbyCollege": "Engineering Institute",
+    "distanceKm": 3.5,
+    "rent": 12000,
+    "roomType": "Studio",
+    "availability": "Immediate",
+    "genderPreference": "Any",
+    "amenities": [
+      "Private Kitchen",
+      "WiFi",
+      "Fridge",
+      "Geyser"
+    ],
+    "description": "Best for students who need independent cooking and privacy.",
+    "contactName": "Mr. Khan",
+    "contactPhone": "+91 90000 10003",
+    "createdAt": "2026-04-03T10:00:00.000Z"
+  },
+  {
+    "id": "room-4",
+    "title": "Budget shared room for boys",
+    "area": "Patel Nagar",
+    "nearbyCollege": "Engineering Institute",
+    "distanceKm": 4.2,
+    "rent": 5600,
+    "roomType": "Shared",
+    "availability": "From next month",
+    "genderPreference": "Boys",
+    "amenities": [
+      "WiFi",
+      "Locker",
+      "Cleaning"
+    ],
+    "description": "Affordable setup for students who want low monthly expense.",
+    "contactName": "Mr. Gupta",
+    "contactPhone": "+91 90000 10004",
+    "createdAt": "2026-04-04T10:00:00.000Z"
+  },
+  {
+    "id": "room-5",
+    "title": "Girls single room with balcony",
+    "area": "GTB Nagar",
+    "nearbyCollege": "Medical Campus",
+    "distanceKm": 1.4,
+    "rent": 9800,
+    "roomType": "Single",
+    "availability": "Within 7 days",
+    "genderPreference": "Girls",
+    "amenities": [
+      "Balcony",
+      "WiFi",
+      "Power Backup"
+    ],
+    "description": "Bright single room close to markets and coaching centers.",
+    "contactName": "Mrs. Arora",
+    "contactPhone": "+91 90000 10005",
+    "createdAt": "2026-04-05T10:00:00.000Z"
+  }
+]
